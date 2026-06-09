@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>📚 SMS</h2>
+
+        <ul>
+            <li><a href="#"><i class="fa fa-home"></i> Dashboard</a></li>
+            <li><a href="#"><i class="fa fa-user"></i> Students</a></li>
+            <li><a href="#"><i class="fa fa-book"></i> Courses</a></li>
+            <li><a href="#"><i class="fa fa-chart-line"></i> Reports</a></li>
+            <li><a href="#"><i class="fa fa-cog"></i> Settings</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="topbar">
+            <h1>Student Management System</h1>
+            <button class="logout">Logout</button>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-container">
+
+            <h2>Add Student</h2>
+
+            <form action="StudentServlet" method="post">
+
+                <div class="input-box">
+                    <i class="fa fa-user"></i>
+                    <input type="text" name="name" placeholder="Student Name" required>
+                </div>
+
+                <div class="input-box">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-box">
+                    <i class="fa fa-graduation-cap"></i>
+                    <input type="text" name="course" placeholder="Course Name" required>
+                </div>
+
+                <div class="input-box">
+                    <i class="fa fa-calendar"></i>
+                    <input type="number" name="age" placeholder="Age" required>
+                </div>
+
+                <button type="submit" class="btn">
+                    Add Student
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Student Cards -->
+        <div class="student-section">
+
+            <h2>Student Records</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="https://i.pravatar.cc/100?img=1">
+                    <h3>Rahul Sharma</h3>
+                    <p>MCA Student</p>
+                    <span>Age: 22</span>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pravatar.cc/100?img=5">
+                    <h3>Priya Verma</h3>
+                    <p>BCA Student</p>
+                    <span>Age: 21</span>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pravatar.cc/100?img=8">
+                    <h3>Arjun Kumar</h3>
+                    <p>B.Tech Student</p>
+                    <span>Age: 23</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
